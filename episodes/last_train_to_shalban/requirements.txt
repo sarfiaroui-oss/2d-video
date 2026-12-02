@@ -1,0 +1,1 @@
+-r ../../ref/kalighat_studio_60s_package/requirements.txt

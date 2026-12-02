@@ -1,0 +1,50 @@
+{
+  "title": "Last Train to Shalban",
+  "dialogue": [
+    {
+      "id": "anika_platform",
+      "speaker": "anika",
+      "voice": "priyamvada",
+      "start": 11.9,
+      "end": 15.3,
+      "hindi": "नानी का घर गाँव के उस पार है।",
+      "subtitle": "My grandmother’s house is past the village."
+    },
+    {
+      "id": "parul_train",
+      "speaker": "parul",
+      "voice": "priyamvada",
+      "start": 17.85,
+      "end": 21.35,
+      "hindi": "वो ट्रेन बीस साल से बंद है।",
+      "subtitle": "That train stopped running twenty years ago."
+    },
+    {
+      "id": "kabir_train",
+      "speaker": "kabir",
+      "voice": "pratham",
+      "start": 22.15,
+      "end": 24.9,
+      "hindi": "तो हम किस ट्रेन से आए?",
+      "subtitle": "Then what train did we come on?"
+    },
+    {
+      "id": "nirmal_warning",
+      "speaker": "nirmal",
+      "voice": "rohan",
+      "start": 25.55,
+      "end": 30.65,
+      "hindi": "तुम्हारी कार बाहर है। घर की घंटी बजे, तो दरवाज़ा मत खोलना।",
+      "subtitle": "Your car’s outside. If the house bell rings,\nleave the door shut."
+    },
+    {
+      "id": "grandmother",
+      "speaker": "grandmother",
+      "voice": "priyamvada",
+      "start": 54.8,
+      "end": 58.15,
+      "hindi": "अनिका, तुम्हारी सीट अभी भी खाली है।",
+      "subtitle": "Anika, your seat is still empty."
+    }
+  ]
+}
