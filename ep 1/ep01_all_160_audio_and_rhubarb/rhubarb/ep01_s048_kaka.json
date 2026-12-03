@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_6271a9666c1de485/artifacts/file_generation/ttl=63d/intermediate/EP01_Full_160_Audio_Rhubarb_Final/tmp16k/ep01_s048_kaka.wav",
+    "duration": 5.11
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.06, "value": "B" },
+    { "start": 0.06, "end": 0.11, "value": "F" },
+    { "start": 0.11, "end": 0.32, "value": "C" },
+    { "start": 0.32, "end": 0.39, "value": "B" },
+    { "start": 0.39, "end": 0.67, "value": "C" },
+    { "start": 0.67, "end": 0.75, "value": "A" },
+    { "start": 0.75, "end": 0.96, "value": "B" },
+    { "start": 0.96, "end": 1.04, "value": "A" },
+    { "start": 1.04, "end": 1.19, "value": "C" },
+    { "start": 1.19, "end": 1.26, "value": "B" },
+    { "start": 1.26, "end": 1.40, "value": "D" },
+    { "start": 1.40, "end": 2.03, "value": "B" },
+    { "start": 2.03, "end": 2.10, "value": "C" },
+    { "start": 2.10, "end": 2.18, "value": "A" },
+    { "start": 2.18, "end": 2.41, "value": "B" },
+    { "start": 2.41, "end": 2.55, "value": "E" },
+    { "start": 2.55, "end": 2.83, "value": "F" },
+    { "start": 2.83, "end": 2.97, "value": "E" },
+    { "start": 2.97, "end": 3.04, "value": "B" },
+    { "start": 3.04, "end": 3.12, "value": "A" },
+    { "start": 3.12, "end": 3.21, "value": "B" },
+    { "start": 3.21, "end": 3.35, "value": "D" },
+    { "start": 3.35, "end": 3.42, "value": "C" },
+    { "start": 3.42, "end": 4.12, "value": "B" },
+    { "start": 4.12, "end": 4.20, "value": "A" },
+    { "start": 4.20, "end": 4.33, "value": "F" },
+    { "start": 4.33, "end": 4.47, "value": "B" },
+    { "start": 4.47, "end": 4.54, "value": "C" },
+    { "start": 4.54, "end": 5.10, "value": "B" },
+    { "start": 5.10, "end": 5.11, "value": "X" }
+  ]
+}

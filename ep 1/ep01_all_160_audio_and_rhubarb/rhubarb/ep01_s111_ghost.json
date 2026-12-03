@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_6271a9666c1de485/artifacts/file_generation/ttl=63d/intermediate/EP01_Full_160_Audio_Rhubarb_Final/tmp16k/ep01_s111_ghost.wav",
+    "duration": 4.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.48, "value": "D" },
+    { "start": 0.48, "end": 0.90, "value": "E" },
+    { "start": 0.90, "end": 1.11, "value": "C" },
+    { "start": 1.11, "end": 1.18, "value": "B" },
+    { "start": 1.18, "end": 1.28, "value": "A" },
+    { "start": 1.28, "end": 1.34, "value": "F" },
+    { "start": 1.34, "end": 1.60, "value": "B" },
+    { "start": 1.60, "end": 1.67, "value": "C" },
+    { "start": 1.67, "end": 1.74, "value": "E" },
+    { "start": 1.74, "end": 1.93, "value": "A" },
+    { "start": 1.93, "end": 2.40, "value": "B" },
+    { "start": 2.40, "end": 2.47, "value": "G" },
+    { "start": 2.47, "end": 2.89, "value": "B" },
+    { "start": 2.89, "end": 3.03, "value": "F" },
+    { "start": 3.03, "end": 3.23, "value": "D" },
+    { "start": 3.23, "end": 3.31, "value": "C" },
+    { "start": 3.31, "end": 3.39, "value": "A" },
+    { "start": 3.39, "end": 3.74, "value": "E" },
+    { "start": 3.74, "end": 3.81, "value": "C" },
+    { "start": 3.81, "end": 3.88, "value": "B" },
+    { "start": 3.88, "end": 4.51, "value": "E" },
+    { "start": 4.51, "end": 4.52, "value": "X" }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_6271a9666c1de485/artifacts/file_generation/ttl=63d/intermediate/EP01_Full_160_Audio_Rhubarb_Final/tmp16k/ep01_s098_aarav.wav",
+    "duration": 6.56
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.16, "value": "B" },
+    { "start": 0.16, "end": 0.25, "value": "A" },
+    { "start": 0.25, "end": 0.42, "value": "C" },
+    { "start": 0.42, "end": 0.49, "value": "B" },
+    { "start": 0.49, "end": 0.63, "value": "C" },
+    { "start": 0.63, "end": 1.12, "value": "F" },
+    { "start": 1.12, "end": 1.19, "value": "B" },
+    { "start": 1.19, "end": 1.26, "value": "C" },
+    { "start": 1.26, "end": 1.61, "value": "F" },
+    { "start": 1.61, "end": 1.69, "value": "A" },
+    { "start": 1.69, "end": 2.27, "value": "F" },
+    { "start": 2.27, "end": 2.43, "value": "X" },
+    { "start": 2.43, "end": 2.67, "value": "B" },
+    { "start": 2.67, "end": 2.88, "value": "F" },
+    { "start": 2.88, "end": 2.95, "value": "B" },
+    { "start": 2.95, "end": 3.09, "value": "C" },
+    { "start": 3.09, "end": 3.23, "value": "B" },
+    { "start": 3.23, "end": 3.31, "value": "A" },
+    { "start": 3.31, "end": 3.52, "value": "C" },
+    { "start": 3.52, "end": 3.66, "value": "B" },
+    { "start": 3.66, "end": 3.73, "value": "C" },
+    { "start": 3.73, "end": 4.22, "value": "B" },
+    { "start": 4.22, "end": 4.30, "value": "A" },
+    { "start": 4.30, "end": 4.50, "value": "B" },
+    { "start": 4.50, "end": 4.78, "value": "F" },
+    { "start": 4.78, "end": 5.69, "value": "B" },
+    { "start": 5.69, "end": 5.90, "value": "F" },
+    { "start": 5.90, "end": 5.98, "value": "A" },
+    { "start": 5.98, "end": 6.34, "value": "F" },
+    { "start": 6.34, "end": 6.48, "value": "C" },
+    { "start": 6.48, "end": 6.55, "value": "E" },
+    { "start": 6.55, "end": 6.56, "value": "X" }
+  ]
+}

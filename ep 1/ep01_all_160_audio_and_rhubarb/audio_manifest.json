@@ -1,0 +1,3203 @@
+{
+  "episode": "EP01",
+  "title": "Raat 7 Baje Ke Baad: Kaale Kuan Ka Raaz",
+  "total_shots": 160,
+  "narrator_shots": 72,
+  "animated_shots": 88,
+  "tts_engine": "Gemini Text-to-Speech (hi-IN, 24 kHz mono PCM WAV)",
+  "rhubarb_version": "1.14.0 (-r phonetic)",
+  "locked_voices": {
+    "NARRATOR": "Charon",
+    "KAKA": "Orus",
+    "ROHIT": "Puck",
+    "PRIYA": "Kore",
+    "AARAV": "Leda",
+    "BUNTY": "Fenrir",
+    "PAPPU": "Zephyr",
+    "GHOST": "Charon",
+    "SARPANCH": "Charon",
+    "TEA_SELLER": "Charon",
+    "DADI": "Aoede",
+    "MEENA": "Aoede",
+    "ALL": "Orus+Leda+Kore+Puck"
+  },
+  "shots": [
+    {
+      "shot_id": "SHOT_001",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s001_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.159,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_002",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.44,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s002_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s002_bunty.json",
+          "duration_s": 4.147,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s002_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s002_pappu.json",
+          "duration_s": 4.038,
+          "start_s": 4.6
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_003",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.73,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s003_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s003_kaka.json",
+          "duration_s": 5.372,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s003_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s003_aarav.json",
+          "duration_s": 3.105,
+          "start_s": 5.82
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_004",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.4,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s004_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s004_bunty.json",
+          "duration_s": 3.091,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s004_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s004_kaka.json",
+          "duration_s": 5.056,
+          "start_s": 3.54
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_005",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s005_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.156,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_006",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.89,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s006_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s006_kaka.json",
+          "duration_s": 4.45,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s006_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s006_aarav.json",
+          "duration_s": 4.195,
+          "start_s": 4.9
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_007",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s007_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.167,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_008",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.1,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s008_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s008_bunty.json",
+          "duration_s": 5.94,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s008_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s008_pappu.json",
+          "duration_s": 2.91,
+          "start_s": 6.39
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_009",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s009_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.164,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_010",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.18,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "TEA_SELLER",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s010_tea_seller.wav",
+          "rhubarb_json": "rhubarb/ep01_s010_tea_seller.json",
+          "duration_s": 6.684,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s010_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s010_aarav.json",
+          "duration_s": 2.25,
+          "start_s": 7.13
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_011",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s011_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s011_bunty.json",
+          "duration_s": 3.905,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s011_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s011_kaka.json",
+          "duration_s": 5.015,
+          "start_s": 4.35
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_012",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s012_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.152,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_013",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s013_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.152,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_014",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s014_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.159,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_015",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.65,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s015_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s015_pappu.json",
+          "duration_s": 4.695,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s015_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s015_priya.json",
+          "duration_s": 3.701,
+          "start_s": 5.15
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_016",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s016_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.148,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_017",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s017_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.153,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_018",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "SARPANCH",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s018_sarpanch.wav",
+          "rhubarb_json": "rhubarb/ep01_s018_sarpanch.json",
+          "duration_s": 6.074,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s018_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s018_kaka.json",
+          "duration_s": 2.832,
+          "start_s": 6.52
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_019",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s019_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.158,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_020",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "SARPANCH",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s020_sarpanch.wav",
+          "rhubarb_json": "rhubarb/ep01_s020_sarpanch.json",
+          "duration_s": 6.453,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s020_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s020_kaka.json",
+          "duration_s": 2.447,
+          "start_s": 6.9
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_021",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s021_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.16,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_022",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s022_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s022_kaka.json",
+          "duration_s": 4.89,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s022_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s022_bunty.json",
+          "duration_s": 4.004,
+          "start_s": 5.34
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_023",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s023_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s023_aarav.json",
+          "duration_s": 5.525,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s023_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s023_kaka.json",
+          "duration_s": 3.376,
+          "start_s": 5.98
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_024",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s024_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.162,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_025",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s025_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s025_priya.json",
+          "duration_s": 5.324,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s025_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s025_kaka.json",
+          "duration_s": 3.57,
+          "start_s": 5.77
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_026",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s026_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.164,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_027",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s027_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.169,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_028",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s028_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s028_pappu.json",
+          "duration_s": 3.789,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s028_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s028_kaka.json",
+          "duration_s": 5.112,
+          "start_s": 4.24
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_029",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "SARPANCH",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s029_sarpanch.wav",
+          "rhubarb_json": "rhubarb/ep01_s029_sarpanch.json",
+          "duration_s": 7.237,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s029_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s029_rohit.json",
+          "duration_s": 1.674,
+          "start_s": 7.69
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_030",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.98,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s030_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s030_bunty.json",
+          "duration_s": 4.443,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s030_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s030_pappu.json",
+          "duration_s": 3.285,
+          "start_s": 4.89
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_031",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s031_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s031_kaka.json",
+          "duration_s": 5.125,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s031_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s031_aarav.json",
+          "duration_s": 3.782,
+          "start_s": 5.58
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_032",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s032_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.149,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_033",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s033_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.165,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_034",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s034_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.148,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_035",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.3,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s035_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s035_aarav.json",
+          "duration_s": 5.305,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s035_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s035_kaka.json",
+          "duration_s": 3.748,
+          "start_s": 5.75
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_036",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s036_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.155,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_037",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.05,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s037_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s037_bunty.json",
+          "duration_s": 3.451,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s037_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s037_rohit.json",
+          "duration_s": 4.349,
+          "start_s": 3.9
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_038",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s038_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.153,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_039",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.23,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s039_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s039_pappu.json",
+          "duration_s": 4.608,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s039_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s039_kaka.json",
+          "duration_s": 3.376,
+          "start_s": 5.06
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_040",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s040_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.158,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_041",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s041_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s041_bunty.json",
+          "duration_s": 3.492,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s041_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s041_pappu.json",
+          "duration_s": 5.402,
+          "start_s": 3.94
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_042",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s042_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s042_bunty.json",
+          "duration_s": 3.581,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s042_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s042_priya.json",
+          "duration_s": 5.326,
+          "start_s": 4.03
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_043",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s043_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.154,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_044",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s044_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.144,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_045",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s045_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s045_ghost.json",
+          "duration_s": 9.152,
+          "start_s": 0.2,
+          "fx_wav_file": "audio/ep01_s045_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_046",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.39,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s046_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s046_rohit.json",
+          "duration_s": 2.485,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s046_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s046_bunty.json",
+          "duration_s": 4.655,
+          "start_s": 2.94
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_047",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.86,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s047_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s047_priya.json",
+          "duration_s": 2.982,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s047_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s047_kaka.json",
+          "duration_s": 4.624,
+          "start_s": 3.43
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_048",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s048_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s048_kaka.json",
+          "duration_s": 5.116,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s048_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s048_ghost.json",
+          "duration_s": 3.8,
+          "start_s": 5.57,
+          "fx_wav_file": "audio/ep01_s048_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_049",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.02,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s049_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s049_pappu.json",
+          "duration_s": 3.275,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s049_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s049_aarav.json",
+          "duration_s": 3.496,
+          "start_s": 3.73
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_050",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.18,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s050_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s050_ghost.json",
+          "duration_s": 5.393,
+          "start_s": 0.2,
+          "fx_wav_file": "audio/ep01_s050_ghost_fx.wav"
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s050_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s050_kaka.json",
+          "duration_s": 3.534,
+          "start_s": 5.84
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_051",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s051_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.152,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_052",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s052_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.156,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_053",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s053_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s053_rohit.json",
+          "duration_s": 4.45,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s053_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s053_priya.json",
+          "duration_s": 4.459,
+          "start_s": 4.9
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_054",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s054_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.157,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_055",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.74,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s055_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s055_bunty.json",
+          "duration_s": 2.936,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s055_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s055_kaka.json",
+          "duration_s": 5.551,
+          "start_s": 3.39
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_056",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s056_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s056_aarav.json",
+          "duration_s": 6.506,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s056_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s056_kaka.json",
+          "duration_s": 2.416,
+          "start_s": 6.96
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_057",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.92,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s057_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s057_kaka.json",
+          "duration_s": 8.923,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_058",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s058_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s058_rohit.json",
+          "duration_s": 5.252,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s058_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s058_priya.json",
+          "duration_s": 3.66,
+          "start_s": 5.7
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_059",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s059_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.166,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_060",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s060_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.154,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_061",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s061_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.154,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_062",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.22,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s062_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s062_kaka.json",
+          "duration_s": 5.187,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s062_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s062_bunty.json",
+          "duration_s": 3.788,
+          "start_s": 5.64
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_063",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s063_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.165,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_064",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s064_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.151,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_065",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s065_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s065_aarav.json",
+          "duration_s": 6.004,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s065_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s065_kaka.json",
+          "duration_s": 2.895,
+          "start_s": 6.45
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_066",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s066_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s066_rohit.json",
+          "duration_s": 6.483,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s066_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s066_kaka.json",
+          "duration_s": 2.422,
+          "start_s": 6.93
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_067",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.88,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s067_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s067_bunty.json",
+          "duration_s": 3.968,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s067_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s067_aarav.json",
+          "duration_s": 4.66,
+          "start_s": 4.42
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_068",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s068_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.153,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_069",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s069_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.156,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_070",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s070_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s070_kaka.json",
+          "duration_s": 4.025,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "SARPANCH",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s070_sarpanch.wav",
+          "rhubarb_json": "rhubarb/ep01_s070_sarpanch.json",
+          "duration_s": 4.884,
+          "start_s": 4.48
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_071",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s071_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.163,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_072",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "DADI",
+          "voice_id": "Aoede",
+          "wav_file": "audio/ep01_s072_dadi.wav",
+          "rhubarb_json": "rhubarb/ep01_s072_dadi.json",
+          "duration_s": 9.162,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_073",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s073_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.161,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_074",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s074_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.159,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_075",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s075_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s075_priya.json",
+          "duration_s": 5.867,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s075_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s075_rohit.json",
+          "duration_s": 3.038,
+          "start_s": 6.32
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_076",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s076_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s076_aarav.json",
+          "duration_s": 5.636,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "DADI",
+          "voice_id": "Aoede",
+          "wav_file": "audio/ep01_s076_dadi.wav",
+          "rhubarb_json": "rhubarb/ep01_s076_dadi.json",
+          "duration_s": 3.272,
+          "start_s": 6.09
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_077",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s077_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s077_kaka.json",
+          "duration_s": 6.03,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s077_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s077_aarav.json",
+          "duration_s": 2.886,
+          "start_s": 6.48
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_078",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s078_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s078_bunty.json",
+          "duration_s": 2.991,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "SARPANCH",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s078_sarpanch.wav",
+          "rhubarb_json": "rhubarb/ep01_s078_sarpanch.json",
+          "duration_s": 5.913,
+          "start_s": 3.44
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_079",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s079_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.148,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_080",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s080_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.152,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_081",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s081_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.163,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_082",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s082_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s082_priya.json",
+          "duration_s": 5.845,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s082_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s082_aarav.json",
+          "duration_s": 3.047,
+          "start_s": 6.29
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_083",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s083_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.148,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_084",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s084_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s084_bunty.json",
+          "duration_s": 3.561,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s084_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s084_aarav.json",
+          "duration_s": 5.351,
+          "start_s": 4.01
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_085",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.37,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s085_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s085_kaka.json",
+          "duration_s": 5.865,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "ALL",
+          "voice_id": "Orus+Leda+Kore+Puck",
+          "wav_file": "audio/ep01_s085_all.wav",
+          "rhubarb_json": "rhubarb/ep01_s085_all.json",
+          "duration_s": 2.251,
+          "start_s": 6.32
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_086",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s086_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.149,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_087",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s087_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.166,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_088",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s088_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.161,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_089",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.95,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s089_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s089_kaka.json",
+          "duration_s": 7.948,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_090",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.05,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s090_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s090_aarav.json",
+          "duration_s": 4.69,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s090_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s090_rohit.json",
+          "duration_s": 3.113,
+          "start_s": 5.14
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_091",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s091_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s091_bunty.json",
+          "duration_s": 4.483,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s091_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s091_rohit.json",
+          "duration_s": 4.434,
+          "start_s": 4.93
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_092",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s092_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.167,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_093",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.18,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s093_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s093_aarav.json",
+          "duration_s": 5.711,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s093_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s093_kaka.json",
+          "duration_s": 2.215,
+          "start_s": 6.16
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_094",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.32,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s094_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s094_bunty.json",
+          "duration_s": 3.997,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s094_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s094_kaka.json",
+          "duration_s": 5.07,
+          "start_s": 4.45
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_095",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s095_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.166,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_096",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.09,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s096_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s096_aarav.json",
+          "duration_s": 5.116,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s096_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s096_kaka.json",
+          "duration_s": 3.72,
+          "start_s": 5.57
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_097",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s097_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s097_kaka.json",
+          "duration_s": 4.114,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s097_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s097_aarav.json",
+          "duration_s": 4.78,
+          "start_s": 4.56
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_098",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s098_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s098_aarav.json",
+          "duration_s": 6.561,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s098_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s098_kaka.json",
+          "duration_s": 2.341,
+          "start_s": 7.01
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_099",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s099_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.161,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_100",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s100_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.16,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_101",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s101_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.163,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_102",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 6.91,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s102_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s102_pappu.json",
+          "duration_s": 4.229,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s102_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s102_kaka.json",
+          "duration_s": 2.431,
+          "start_s": 4.68
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_103",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s103_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.162,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_104",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.19,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s104_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s104_aarav.json",
+          "duration_s": 5.746,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s104_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s104_kaka.json",
+          "duration_s": 3.197,
+          "start_s": 6.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_105",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s105_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.164,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_106",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 6.57,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s106_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s106_bunty.json",
+          "duration_s": 3.493,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s106_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s106_pappu.json",
+          "duration_s": 2.824,
+          "start_s": 3.94
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_107",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s107_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.162,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_108",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s108_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s108_ghost.json",
+          "duration_s": 9.159,
+          "start_s": 0.2,
+          "fx_wav_file": "audio/ep01_s108_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_109",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s109_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s109_kaka.json",
+          "duration_s": 3.173,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s109_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s109_ghost.json",
+          "duration_s": 5.744,
+          "start_s": 3.62,
+          "fx_wav_file": "audio/ep01_s109_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_110",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.53,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s110_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s110_aarav.json",
+          "duration_s": 4.112,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s110_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s110_pappu.json",
+          "duration_s": 3.167,
+          "start_s": 4.56
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_111",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s111_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s111_kaka.json",
+          "duration_s": 4.397,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s111_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s111_ghost.json",
+          "duration_s": 4.524,
+          "start_s": 4.85,
+          "fx_wav_file": "audio/ep01_s111_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_112",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s112_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.148,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_113",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s113_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s113_aarav.json",
+          "duration_s": 3.213,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s113_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s113_bunty.json",
+          "duration_s": 5.702,
+          "start_s": 3.66
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_114",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.36,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s114_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s114_ghost.json",
+          "duration_s": 8.361,
+          "start_s": 0.2,
+          "fx_wav_file": "audio/ep01_s114_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_115",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.52,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s115_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s115_bunty.json",
+          "duration_s": 3.842,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s115_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s115_kaka.json",
+          "duration_s": 4.428,
+          "start_s": 4.29
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_116",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s116_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.156,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_117",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s117_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.167,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_118",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 6.84,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s118_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s118_pappu.json",
+          "duration_s": 3.616,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s118_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s118_bunty.json",
+          "duration_s": 2.97,
+          "start_s": 4.07
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_119",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s119_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s119_kaka.json",
+          "duration_s": 3.318,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s119_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 5.583,
+          "start_s": 3.77
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_120",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.02,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s120_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s120_aarav.json",
+          "duration_s": 5.436,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s120_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s120_priya.json",
+          "duration_s": 3.33,
+          "start_s": 5.89
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_121",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s121_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.165,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_122",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s122_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.153,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_123",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.8,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s123_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s123_priya.json",
+          "duration_s": 5.065,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s123_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s123_bunty.json",
+          "duration_s": 3.482,
+          "start_s": 5.52
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_124",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s124_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.147,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_125",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.05,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s125_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s125_kaka.json",
+          "duration_s": 7.047,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_126",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s126_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s126_ghost.json",
+          "duration_s": 9.151,
+          "start_s": 0.2,
+          "fx_wav_file": "audio/ep01_s126_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_127",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s127_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.155,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_128",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 7.9,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s128_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s128_kaka.json",
+          "duration_s": 7.899,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_129",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.08,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s129_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s129_aarav.json",
+          "duration_s": 9.077,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_130",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s130_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.151,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_131",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s131_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s131_kaka.json",
+          "duration_s": 5.363,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "GHOST",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s131_ghost.wav",
+          "rhubarb_json": "rhubarb/ep01_s131_ghost.json",
+          "duration_s": 3.548,
+          "start_s": 5.81,
+          "fx_wav_file": "audio/ep01_s131_ghost_fx.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_132",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s132_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.155,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_133",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s133_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.152,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_134",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s134_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.155,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_135",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s135_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.153,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_136",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s136_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s136_rohit.json",
+          "duration_s": 5.089,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s136_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s136_priya.json",
+          "duration_s": 3.804,
+          "start_s": 5.54
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_137",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s137_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.154,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_138",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "SARPANCH",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s138_sarpanch.wav",
+          "rhubarb_json": "rhubarb/ep01_s138_sarpanch.json",
+          "duration_s": 7.16,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s138_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s138_kaka.json",
+          "duration_s": 1.744,
+          "start_s": 7.61
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_139",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.13,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s139_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s139_aarav.json",
+          "duration_s": 3.696,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "DADI",
+          "voice_id": "Aoede",
+          "wav_file": "audio/ep01_s139_dadi.wav",
+          "rhubarb_json": "rhubarb/ep01_s139_dadi.json",
+          "duration_s": 5.189,
+          "start_s": 4.15
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_140",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "MEENA",
+          "voice_id": "Aoede",
+          "wav_file": "audio/ep01_s140_meena.wav",
+          "rhubarb_json": "rhubarb/ep01_s140_meena.json",
+          "duration_s": 6.317,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s140_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s140_kaka.json",
+          "duration_s": 2.595,
+          "start_s": 6.77
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_141",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "MEENA",
+          "voice_id": "Aoede",
+          "wav_file": "audio/ep01_s141_meena.wav",
+          "rhubarb_json": "rhubarb/ep01_s141_meena.json",
+          "duration_s": 4.597,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s141_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s141_kaka.json",
+          "duration_s": 4.321,
+          "start_s": 5.05
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_142",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s142_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.153,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_143",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.9,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s143_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s143_kaka.json",
+          "duration_s": 5.657,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "ALL",
+          "voice_id": "Orus+Leda+Kore+Puck",
+          "wav_file": "audio/ep01_s143_all.wav",
+          "rhubarb_json": "rhubarb/ep01_s143_all.json",
+          "duration_s": 2.989,
+          "start_s": 6.11
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_144",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.95,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s144_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s144_kaka.json",
+          "duration_s": 5.736,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s144_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s144_aarav.json",
+          "duration_s": 2.964,
+          "start_s": 6.19
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_145",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 6.96,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s145_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s145_bunty.json",
+          "duration_s": 3.805,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s145_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s145_pappu.json",
+          "duration_s": 2.906,
+          "start_s": 4.25
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_146",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "BUNTY",
+          "voice_id": "Fenrir",
+          "wav_file": "audio/ep01_s146_bunty.wav",
+          "rhubarb_json": "rhubarb/ep01_s146_bunty.json",
+          "duration_s": 3.368,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s146_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s146_kaka.json",
+          "duration_s": 5.551,
+          "start_s": 3.82
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_147",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s147_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.152,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_148",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s148_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s148_kaka.json",
+          "duration_s": 9.155,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_149",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "ROHIT",
+          "voice_id": "Puck",
+          "wav_file": "audio/ep01_s149_rohit.wav",
+          "rhubarb_json": "rhubarb/ep01_s149_rohit.json",
+          "duration_s": 5.042,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s149_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s149_priya.json",
+          "duration_s": 3.869,
+          "start_s": 5.49
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_150",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s150_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.164,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_151",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s151_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.155,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_152",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s152_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.168,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_153",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.22,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s153_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s153_kaka.json",
+          "duration_s": 6.186,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s153_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s153_aarav.json",
+          "duration_s": 2.787,
+          "start_s": 6.64
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_154",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.16,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s154_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.158,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_155",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 9.14,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "PAPPU",
+          "voice_id": "Zephyr",
+          "wav_file": "audio/ep01_s155_pappu.wav",
+          "rhubarb_json": "rhubarb/ep01_s155_pappu.json",
+          "duration_s": 3.654,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "PRIYA",
+          "voice_id": "Kore",
+          "wav_file": "audio/ep01_s155_priya.wav",
+          "rhubarb_json": "rhubarb/ep01_s155_priya.json",
+          "duration_s": 5.241,
+          "start_s": 4.1
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_156",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.15,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s156_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.149,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_157",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.98,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s157_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s157_kaka.json",
+          "duration_s": 6.203,
+          "start_s": 0.2
+        },
+        {
+          "speaker": "AARAV",
+          "voice_id": "Leda",
+          "wav_file": "audio/ep01_s157_aarav.wav",
+          "rhubarb_json": "rhubarb/ep01_s157_aarav.json",
+          "duration_s": 2.529,
+          "start_s": 6.65
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_158",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 9.17,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s158_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 9.166,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_159",
+      "shot_type": "ANIMATED_SHOT",
+      "total_speaking_s": 8.08,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "KAKA",
+          "voice_id": "Orus",
+          "wav_file": "audio/ep01_s159_kaka.wav",
+          "rhubarb_json": "rhubarb/ep01_s159_kaka.json",
+          "duration_s": 8.084,
+          "start_s": 0.2
+        }
+      ]
+    },
+    {
+      "shot_id": "SHOT_160",
+      "shot_type": "NARRATOR_SHOT",
+      "total_speaking_s": 6.28,
+      "fits_10s_window": true,
+      "clips": [
+        {
+          "speaker": "NARRATOR",
+          "voice_id": "Charon",
+          "wav_file": "audio/ep01_s160_narrator.wav",
+          "rhubarb_json": null,
+          "duration_s": 6.278,
+          "start_s": 0.2
+        }
+      ]
+    }
+  ]
+}

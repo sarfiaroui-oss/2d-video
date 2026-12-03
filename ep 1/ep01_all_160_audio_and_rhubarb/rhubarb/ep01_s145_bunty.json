@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_6271a9666c1de485/artifacts/file_generation/ttl=63d/intermediate/EP01_Full_160_Audio_Rhubarb_Final/tmp16k/ep01_s145_bunty.wav",
+    "duration": 3.80
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.12, "value": "X" },
+    { "start": 0.12, "end": 0.20, "value": "B" },
+    { "start": 0.20, "end": 0.28, "value": "A" },
+    { "start": 0.28, "end": 0.53, "value": "G" },
+    { "start": 0.53, "end": 0.61, "value": "B" },
+    { "start": 0.61, "end": 0.78, "value": "A" },
+    { "start": 0.78, "end": 0.85, "value": "C" },
+    { "start": 0.85, "end": 1.27, "value": "B" },
+    { "start": 1.27, "end": 1.41, "value": "C" },
+    { "start": 1.41, "end": 1.62, "value": "F" },
+    { "start": 1.62, "end": 1.70, "value": "A" },
+    { "start": 1.70, "end": 1.77, "value": "D" },
+    { "start": 1.77, "end": 1.90, "value": "B" },
+    { "start": 1.90, "end": 2.11, "value": "C" },
+    { "start": 2.11, "end": 2.30, "value": "D" },
+    { "start": 2.30, "end": 2.35, "value": "C" },
+    { "start": 2.35, "end": 2.53, "value": "B" },
+    { "start": 2.53, "end": 2.67, "value": "F" },
+    { "start": 2.67, "end": 2.74, "value": "C" },
+    { "start": 2.74, "end": 3.37, "value": "B" },
+    { "start": 3.37, "end": 3.58, "value": "C" },
+    { "start": 3.58, "end": 3.65, "value": "F" },
+    { "start": 3.65, "end": 3.79, "value": "B" },
+    { "start": 3.79, "end": 3.80, "value": "X" }
+  ]
+}

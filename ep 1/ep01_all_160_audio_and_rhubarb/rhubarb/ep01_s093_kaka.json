@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_6271a9666c1de485/artifacts/file_generation/ttl=63d/intermediate/EP01_Full_160_Audio_Rhubarb_Final/tmp16k/ep01_s093_kaka.wav",
+    "duration": 2.21
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.13, "value": "B" },
+    { "start": 0.13, "end": 0.20, "value": "C" },
+    { "start": 0.20, "end": 0.28, "value": "A" },
+    { "start": 0.28, "end": 0.35, "value": "D" },
+    { "start": 0.35, "end": 0.57, "value": "A" },
+    { "start": 0.57, "end": 0.68, "value": "B" },
+    { "start": 0.68, "end": 0.82, "value": "C" },
+    { "start": 0.82, "end": 0.89, "value": "B" },
+    { "start": 0.89, "end": 0.97, "value": "A" },
+    { "start": 0.97, "end": 1.07, "value": "D" },
+    { "start": 1.07, "end": 1.14, "value": "H" },
+    { "start": 1.14, "end": 1.21, "value": "B" },
+    { "start": 1.21, "end": 1.49, "value": "C" },
+    { "start": 1.49, "end": 1.59, "value": "A" },
+    { "start": 1.59, "end": 1.65, "value": "B" },
+    { "start": 1.65, "end": 1.70, "value": "C" },
+    { "start": 1.70, "end": 1.98, "value": "B" },
+    { "start": 1.98, "end": 2.05, "value": "C" },
+    { "start": 2.05, "end": 2.19, "value": "E" },
+    { "start": 2.19, "end": 2.21, "value": "X" }
+  ]
+}

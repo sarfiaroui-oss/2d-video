@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_6271a9666c1de485/artifacts/file_generation/ttl=63d/intermediate/EP01_Full_160_Audio_Rhubarb_Final/tmp16k/ep01_s106_pappu.wav",
+    "duration": 2.82
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.28, "value": "A" },
+    { "start": 0.28, "end": 0.55, "value": "B" },
+    { "start": 0.55, "end": 0.76, "value": "F" },
+    { "start": 0.76, "end": 0.84, "value": "A" },
+    { "start": 0.84, "end": 1.02, "value": "C" },
+    { "start": 1.02, "end": 1.58, "value": "B" },
+    { "start": 1.58, "end": 1.66, "value": "A" },
+    { "start": 1.66, "end": 1.83, "value": "D" },
+    { "start": 1.83, "end": 1.90, "value": "C" },
+    { "start": 1.90, "end": 1.97, "value": "B" },
+    { "start": 1.97, "end": 2.11, "value": "E" },
+    { "start": 2.11, "end": 2.18, "value": "D" },
+    { "start": 2.18, "end": 2.32, "value": "H" },
+    { "start": 2.32, "end": 2.60, "value": "C" },
+    { "start": 2.60, "end": 2.81, "value": "B" },
+    { "start": 2.81, "end": 2.82, "value": "X" }
+  ]
+}
